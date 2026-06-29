@@ -1,0 +1,102 @@
+canonical_identifier: bkk:krp/KR2f0001/WYG/v1
+canonical_location: https://kanripo.org/bkk/KR2f0001/WYG/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 太祖高皇帝聖訓
+  date: '2015-08-24 22:30:44.337430'
+  source:
+    repository: kanripo
+    path: KR2f0001
+  edition:
+    short: WYG
+    label: 【四庫全書・文淵閣】
+entity_encoding:
+  identifier: bkk:encoding/kanripo-pua-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+assets:
+  parts:
+  - {seq: 0, filename: KR2f0001_000-WYG.yaml, hash: 'sha256:fd13e922ff89f7e00469b82a5a47e46ff2017bf9ae952e06a93fddbc96ccd845'}
+  - {seq: 1, filename: KR2f0001_001-WYG.yaml, hash: 'sha256:8c12c7ef7c9353b9dc3acec26c436f76cb1bbb3899838fffbe18d3bd0e9df957'}
+  - {seq: 2, filename: KR2f0001_002-WYG.yaml, hash: 'sha256:b4ee7a671e87ced5c9c6d91fa0f56145dd440d73fb77aaca1ab3e221af72f318'}
+  - {seq: 3, filename: KR2f0001_003-WYG.yaml, hash: 'sha256:821cede14ce62737a82b50be3fd36eefacf921e14dead3d09117923f82ed72e6'}
+  - {seq: 4, filename: KR2f0001_004-WYG.yaml, hash: 'sha256:f7bdb9e14b557189a224405ccc7f4ad6de300af488c3f4edb6419c3a2bd9a6d5'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR2f0001_000-WYG.markers.yaml, hash: 'sha256:450e95cdfcf5d1cd8489a63e43f4b5ed113335805e0dbf5387535a975c67bc23'}
+  - {seq: 1, role: markers, filename: assets/KR2f0001_001-WYG.markers.yaml, hash: 'sha256:c142ae5f56af43eeca97311837982c946980e6f2ab7084857949e7033f96291d'}
+  - {seq: 2, role: markers, filename: assets/KR2f0001_002-WYG.markers.yaml, hash: 'sha256:343295cddf332523fccf588bd85c49edb40375ef047b6e4f352d38d1a4361fda'}
+  - {seq: 3, role: markers, filename: assets/KR2f0001_003-WYG.markers.yaml, hash: 'sha256:7f7f8fd930901112ba6d57ad276234b0b0a24da106667936f2e75158af268e54'}
+  - {seq: 4, role: markers, filename: assets/KR2f0001_004-WYG.markers.yaml, hash: 'sha256:d1878828a3a30dbabf4a85607409cc976c379452172525bd308bb0c128069f8a'}
+table_of_contents:
+- ref:
+    seq: 0
+    marker_id: KR2f0001_WYG_000-1a
+    span:
+    - body
+    - 0
+    - 417
+  label: 序康熙二十五年二月二十日
+  type: section
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR2f0001_WYG_000-3a
+    span:
+    - body
+    - 417
+    - 901
+  label: 序乾隆四年十月初十日
+  type: section
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR2f0001_WYG_000-5a
+    span:
+    - body
+    - 901
+    - 1316
+  label: 目録
+  type: section
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR2f0001_WYG_001-1a
+    span:
+    - body
+    - 0
+    - 3887
+  label: 卷一
+  type: section
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR2f0001_WYG_002-1a
+    span:
+    - body
+    - 0
+    - 4550
+  label: 卷二
+  type: section
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR2f0001_WYG_003-1a
+    span:
+    - body
+    - 0
+    - 4343
+  label: 卷三
+  type: section
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR2f0001_WYG_004-1a
+    span:
+    - body
+    - 0
+    - 4077
+  label: 卷四
+  type: section
+  level: 1
+hash: sha256:7ee9076bcb5e13d4f2cd6bc48aa49dea7fd06c4546bf9f4d82242269ba3c0315
